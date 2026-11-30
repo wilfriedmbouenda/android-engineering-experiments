@@ -24,7 +24,7 @@ I am building these with the community, so your feedback is the most useful thin
 
 - Something unclear or missing? Open a [Discussion](https://github.com/wilfriedmbouenda/android-engineering-experiments/discussions) or an [issue](https://github.com/wilfriedmbouenda/android-engineering-experiments/issues).
 - Want to change something? Pull requests are welcome.
-- A star helps me see which resources are useful.
+- A star helps me understand resources are useful.
 
 ## License
 
