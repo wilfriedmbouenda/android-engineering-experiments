@@ -1,6 +1,6 @@
 # Android engineering experiments
 
-I'm Wilfried, a senior Android engineer. This repository is a collection of small, free resources for senior Android engineers and feature leads: templates, checklists and guides.
+I'm Wilfried Mbouenda, a senior Android engineer. This repository is a collection of small, free resources for senior Android engineers and feature leads: templates, checklists and guides.
 
 Each one is an experiment. I publish it, see what is useful, and improve it. This is not a blueprint, it is my process.
 
@@ -28,4 +28,4 @@ I am building these with the community, so your feedback is the most useful thin
 
 ## License
 
-The content is licensed under [CC BY 4.0](LICENSE): share and adapt it, with credit to Wilfried and a link to this repository.
+The content is licensed under [CC BY 4.0](LICENSE): share and adapt it, with credit to Wilfried Mbouenda and a link to this repository.
