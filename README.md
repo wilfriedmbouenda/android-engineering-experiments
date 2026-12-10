@@ -9,6 +9,7 @@ Each one is an experiment. I publish it, see what is useful, and improve it. Thi
 | Resource | What it is | Version |
 |---|---|---|
 | [Feature Kickoff Brief](feature-kickoff-brief/) | A two-page brief to start a mobile feature, and a weekly check to steer it. | 1.1 |
+| [KMP Share-or-Keep Scorecard](kmp-share-or-keep-scorecard/) | Mobile teams with an Android app and an iOS app moving toward KMP | 1.0 | 
 
 More will be added here as I publish them.
 
